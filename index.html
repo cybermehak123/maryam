@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Surprise for Maryam ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="new year.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div id="hearts"></div>
+<div id="progress" hidden><span id="left"></span><div class="track"><i id="bar"></i></div></div>
+<button id="mute" hidden aria-label="Mute music">🔊</button>
+
+<main>
+  <section class="page active">
+    <div class="card">
+      <div class="lock" id="lock">🔐</div>
+      <h1>A Special Surprise for Maryam ❤️</h1>
+      <p>Someone has prepared something special just for you...</p>
+      <input id="pass" type="password" inputmode="numeric" maxlength="4" placeholder="••••" aria-label="Password">
+      <small>Hint: A special four-digit number 😉</small>
+      <button class="btn" id="unlock">Unlock</button>
+      <p id="error" role="alert"></p>
+    </div>
+  </section>
+
+  <section class="page">
+    <h2>Something Magical Is Coming...</h2>
+    <div class="timer">
+      <div><b id="d">00</b>Days</div><div><b id="h">00</b>Hours</div>
+      <div><b id="m">00</b>Minutes</div><div><b id="s">00</b>Seconds</div>
+    </div>
+    <button class="btn next">Next ✨</button>
+  </section>
+
+  <section class="page">
+    <h1 class="huge">HAPPY NEW YEAR 2027 MARYAM!</h1>
+    <p>A New Year, A New Beginning, And A Thousand Beautiful Moments Ahead.</p>
+    <button class="btn next">Continue</button>
+  </section>
+
+  <section class="page">
+    <h2>A Special Wish From Sami 💌</h2>
+    <div class="envelope" id="envelope">💌</div>
+    <div class="letter" id="letter" hidden></div>
+    <button class="btn next">Next</button>
+  </section>
+
+  <section class="page">
+    <h2>Our Beautiful Memories 📸</h2>
+    <div class="gallery">
+      <figure><img src="images/maryam1.jpg" alt="Memory 1"><figcaption>A smile worth remembering</figcaption></figure>
+      <figure><img src="images/maryam2.jpg" alt="Memory 2"><figcaption>Moments that shine</figcaption></figure>
+      <figure><img src="images/maryam3.jpg" alt="Memory 3"><figcaption>Simply beautiful</figcaption></figure>
+      <figure><img src="images/maryam4.jpg" alt="Memory 4"><figcaption>Many more to come ❤️</figcaption></figure>
+    </div>
+    <button class="btn next">Next</button>
+  </section>
+
+  <section class="page">
+    <h2>A Little Extra Surprise ✨</h2>
+    <p>Maryam, there's one more surprise waiting for you...</p>
+    <button class="gift" id="gift" aria-label="Open the gift"><span class="lid"></span><span class="box"></span></button>
+    <div class="card" id="wish" hidden><p>May your 2027 be filled with happiness, unforgettable memories, beautiful surprises and endless smiles. You deserve all the good things life has to offer. ❤️</p></div>
+    <button class="btn next">Next</button>
+  </section>
+
+  <section class="page">
+    <h1 class="huge">HAPPY NEW YEAR MARYAM ❤️</h1>
+    <p>This little website was created with special wishes and lots of effort, just for you.</p>
+    <p class="sign">From Sami, With Best Wishes ❤️</p>
+    <button class="btn" id="replay">Replay Your Surprise ✨</button>
+  </section>
+</main>
+<script src="new year.js"></script>
+</body>
+</html>
